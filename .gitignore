@@ -51,6 +51,8 @@ Thumbs.db
 backend/__pycache__/
 backend/**/*.py[cod]
 backend/*$py.class
+sample_products.csv
+warehouse_inventory.csv
 
 # Virtual Environments
 backend/venv/
