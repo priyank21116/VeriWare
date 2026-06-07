@@ -1,0 +1,145 @@
+# Python
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment files
+.env
+.env.*
+
+# React
+node_modules/
+build/
+dist/
+coverage/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# General
+# ==========================================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# ==========================================
+# Python / FastAPI Backend
+# ==========================================
+backend/__pycache__/
+backend/**/*.py[cod]
+backend/*$py.class
+
+# Virtual Environments
+backend/venv/
+backend/.venv/
+backend/env/
+backend/ENV/
+
+# Python Packaging
+backend/build/
+backend/dist/
+backend/*.egg-info/
+backend/.eggs/
+
+# Testing & Coverage
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/.tox/
+backend/.nox/
+
+# Type Checkers
+backend/.mypy_cache/
+backend/.pyre/
+backend/.ruff_cache/
+
+# Jupyter
+backend/.ipynb_checkpoints/
+
+# Environment Variables
+backend/.env
+backend/.env.*
+backend/*.env
+
+# SQLite Databases
+backend/*.db
+backend/*.sqlite3
+
+# ==========================================
+# React Frontend
+# ==========================================
+frontend/node_modules/
+
+# Build Outputs
+frontend/build/
+frontend/dist/
+
+# Environment Variables
+frontend/.env
+frontend/.env.*
+frontend/*.env
+
+# Testing
+frontend/coverage/
+
+# Package Manager Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Cache
+frontend/.cache/
+frontend/.parcel-cache/
+frontend/.eslintcache
+
+# ==========================================
+# Common Generated Files
+# ==========================================
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================================
+# Secrets & Keys
+# ==========================================
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+ehthumbs.db
+Desktop.ini
+
+
+/.venv/
+{backend,frontend}
+
+venv/__pycache__
